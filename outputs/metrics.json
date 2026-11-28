@@ -1,0 +1,18 @@
+{
+  "original": {
+    "correct": 2,
+    "total": 2
+  },
+  "shuffled": {
+    "correct": 2,
+    "total": 2
+  },
+  "frozen": {
+    "correct": 2,
+    "total": 2
+  },
+  "processing_seconds": 19.291,
+  "seed": 42,
+  "device": "cpu",
+  "weights": "R3D_18_Weights.KINETICS400_V1"
+}
